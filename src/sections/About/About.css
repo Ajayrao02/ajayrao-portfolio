@@ -1,0 +1,319 @@
+.about-bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.about-intro-card {
+  grid-column: span 7;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+}
+
+.about-card-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+.about-intro-text {
+  font-size: clamp(1rem, 1.3vw, 1.13rem);
+  color: var(--text-primary);
+  line-height: 1.75;
+}
+
+.about-quick-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.fact-pill {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.72rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.fact-pill svg {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.fact-pill > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.fact-k {
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  color: var(--text-tertiary);
+}
+
+.fact-v {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Portrait Card */
+.about-portrait-card {
+  grid-column: span 5;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(170deg, var(--bg-card) 0%, var(--bg-secondary) 100%);
+}
+
+.about-portrait-frame {
+  position: relative;
+  flex: 1;
+  min-height: 255px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-top: 1.25rem;
+  overflow: hidden;
+  background-image: radial-gradient(circle at 50% 42%, var(--portrait-rim), transparent 68%);
+}
+
+.about-portrait-frame img {
+  max-height: 270px;
+  width: auto;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: contrast(1.04) saturate(0.92);
+  transition: transform 0.55s var(--ease-editorial);
+}
+
+.about-portrait-card:hover .about-portrait-frame img {
+  transform: scale(1.04);
+}
+
+.about-portrait-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 36%;
+  background: linear-gradient(to top, var(--bg-card) 10%, transparent 100%);
+  pointer-events: none;
+}
+
+.about-portrait-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1.35rem 1.25rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.about-caption-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.about-caption-sub {
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.availability-chip {
+  padding: 0.34rem 0.68rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+}
+
+/* Terminal Card */
+.about-terminal-card {
+  grid-column: span 5;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.terminal-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.8rem 1.1rem;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.terminal-dots {
+  display: flex;
+  gap: 0.38rem;
+}
+
+.terminal-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--border-strong);
+}
+
+.terminal-path {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.terminal-tabs {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.2rem;
+  border-radius: 8px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+.term-tab {
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+
+.term-tab.is-active {
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+
+.terminal-spec-list {
+  padding: 1.1rem 1.25rem;
+  display: grid;
+  gap: 0.62rem;
+  font-size: 0.82rem;
+}
+
+.terminal-spec-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.terminal-spec-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.terminal-spec-row dt {
+  color: var(--text-tertiary);
+}
+
+.terminal-spec-row dd {
+  color: var(--text-primary);
+  text-align: right;
+  font-weight: 500;
+}
+
+.terminal-spec-row dd.is-highlight {
+  color: var(--accent);
+}
+
+.terminal-json {
+  padding: 1.15rem 1.25rem;
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  overflow-x: auto;
+}
+
+/* Philosophy & Learning Goals */
+.about-philosophy-card {
+  grid-column: span 7;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+}
+
+.philosophy-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.philosophy-icon {
+  color: var(--accent);
+}
+
+.philosophy-quote {
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.goals-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.goals-list {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.goals-list li {
+  position: relative;
+  padding-left: 1.2rem;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.goals-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+@media (max-width: 960px) {
+  .about-intro-card,
+  .about-portrait-card,
+  .about-terminal-card,
+  .about-philosophy-card {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 580px) {
+  .about-quick-facts {
+    grid-template-columns: 1fr;
+  }
+}

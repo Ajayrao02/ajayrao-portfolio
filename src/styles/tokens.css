@@ -1,0 +1,78 @@
+/* ==========================================================================
+   DESIGN SYSTEM TOKENS — AJAY RAO PORTFOLIO
+   Palette: Deep Obsidian (#08090B), Slate (#111318), Card (#15171C),
+            Electric Lime (#C5FF41), Crisp Text (#F5F5F5), Muted (#9CA3AF)
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  --bg-primary: #08090b;
+  --bg-secondary: #111318;
+  --bg-card: #15171c;
+  --bg-card-hover: #1a1d24;
+  --bg-glass: rgba(17, 19, 24, 0.74);
+  --bg-glass-strong: rgba(12, 13, 17, 0.88);
+
+  --accent: #c5ff41;
+  --accent-rgb: 197, 255, 65;
+  --accent-ink: #08090b;
+  --accent-soft: rgba(197, 255, 65, 0.12);
+  --accent-border: rgba(197, 255, 65, 0.32);
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+
+  --border-color: #252830;
+  --border-strong: #323642;
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --shadow-card: 0 24px 60px -24px rgba(0, 0, 0, 0.72);
+  --shadow-nav: 0 18px 40px -16px rgba(0, 0, 0, 0.78);
+  --portrait-rim: rgba(197, 255, 65, 0.22);
+  --noise-opacity: 0.032;
+}
+
+[data-theme='light'] {
+  --bg-primary: #f6f6f3;
+  --bg-secondary: #ecece7;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fafaf8;
+  --bg-glass: rgba(255, 255, 255, 0.78);
+  --bg-glass-strong: rgba(250, 250, 248, 0.92);
+
+  --accent: #5d8c00;
+  --accent-rgb: 93, 140, 0;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(93, 140, 0, 0.1);
+  --accent-border: rgba(93, 140, 0, 0.28);
+
+  --text-primary: #111318;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+
+  --border-color: #dcdcd5;
+  --border-strong: #c7c7be;
+  --grid-line: rgba(17, 19, 24, 0.048);
+  --shadow-card: 0 24px 50px -26px rgba(17, 19, 24, 0.14);
+  --shadow-nav: 0 14px 34px -16px rgba(17, 19, 24, 0.16);
+  --portrait-rim: rgba(93, 140, 0, 0.16);
+  --noise-opacity: 0.022;
+}
+
+:root {
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 9999px;
+
+  --container-max: 1260px;
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,240 @@
+.github-skeleton,
+.github-fallback {
+  padding: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.github-error-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.gh-err-icon {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.gh-fallback-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+.gh-fallback-copy {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.github-bento {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.28fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.gh-profile-card {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.gh-user-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gh-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  object-fit: cover;
+}
+
+.gh-display-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.gh-handle {
+  font-size: 0.84rem;
+  color: var(--accent);
+}
+
+.gh-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.gh-stat {
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.gh-stat-val {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.gh-stat-label {
+  font-size: 0.68rem;
+  color: var(--text-tertiary);
+}
+
+.gh-languages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.gh-lang-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--text-secondary);
+}
+
+.gh-lang-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+  gap: 2px;
+}
+
+.gh-lang-legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.gh-lang-legend li,
+.gh-repo-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.lang-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.gh-profile-btn {
+  width: 100%;
+}
+
+/* Repos Grid */
+.gh-repos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.gh-repo-card {
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.gh-repo-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-border);
+}
+
+.gh-repo-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gh-repo-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.gh-repo-arrow {
+  color: var(--text-tertiary);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.gh-repo-card:hover .gh-repo-arrow {
+  color: var(--accent);
+  transform: translate(2px, -2px);
+}
+
+.gh-repo-name {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.gh-repo-desc {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gh-repo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.gh-repo-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+@media (max-width: 960px) {
+  .github-bento {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .gh-repos-grid {
+    grid-template-columns: 1fr;
+  }
+}

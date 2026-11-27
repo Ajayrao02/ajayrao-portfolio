@@ -1,0 +1,72 @@
+export const MARQUEE_TECHS = [
+  { name: 'React.js', icon: 'react' },
+  { name: 'JavaScript', icon: 'javascript' },
+  { name: 'HTML5', icon: 'html5' },
+  { name: 'CSS3', icon: 'css3' },
+  { name: 'Python', icon: 'python' },
+  { name: 'C', icon: 'c' },
+  { name: 'C++', icon: 'cpp' },
+  { name: 'Git', icon: 'git' },
+  { name: 'GitHub', icon: 'github' },
+  { name: 'MongoDB', icon: 'mongodb' },
+  { name: 'Vite', icon: 'vite' },
+];
+
+export const SKILL_CATEGORIES = [
+  {
+    id: 'frontend',
+    code: '01',
+    title: 'Frontend Development',
+    summary: 'Component-driven UI engineering, client-side routing, and responsive layouts.',
+    span: 'wide',
+    skills: [
+      { name: 'React.js', icon: 'react', note: 'Hooks, state & modular UI' },
+      { name: 'JavaScript', icon: 'javascript', note: 'ES6+, async & DOM APIs' },
+      { name: 'HTML5', icon: 'html5', note: 'Semantic markup & a11y' },
+      { name: 'CSS3', icon: 'css3', note: 'Grid, Flexbox & custom tokens' },
+      { name: 'React Router DOM', icon: 'react-router', note: 'Multi-page SPA routing' },
+      { name: 'Bootstrap', icon: 'bootstrap', note: 'Rapid responsive UI grids' },
+      { name: 'Responsive Web Design', icon: 'responsive', note: 'Mobile-first breakpoints' },
+    ],
+  },
+  {
+    id: 'languages',
+    code: '02',
+    title: 'Programming Languages',
+    summary: 'Problem-solving foundations, data structures, and scripting.',
+    span: 'standard',
+    skills: [
+      { name: 'Python', icon: 'python', note: 'Scripting, FastAPI & NLP' },
+      { name: 'C', icon: 'c', note: 'Core procedural foundations' },
+      { name: 'C++', icon: 'cpp', note: 'DSA & problem solving' },
+    ],
+  },
+  {
+    id: 'data',
+    code: '03',
+    title: 'Data and Database',
+    summary: 'Foundational data manipulation, document stores, and ML utilities.',
+    span: 'standard',
+    skills: [
+      { name: 'MongoDB (Basic)', icon: 'mongodb', note: 'Document data modeling' },
+      { name: 'NumPy', icon: 'numpy', note: 'Numerical arrays & math' },
+      { name: 'Pandas', icon: 'pandas', note: 'Tabular data workflows' },
+      { name: 'Scikit-learn', icon: 'scikit', note: 'TF-IDF & cosine similarity' },
+    ],
+  },
+  {
+    id: 'tools',
+    code: '04',
+    title: 'Developer Tools',
+    summary: 'Version control, modern build tooling, and cloud static deployments.',
+    span: 'wide',
+    skills: [
+      { name: 'Git', icon: 'git', note: 'Branching & commit hygiene' },
+      { name: 'GitHub', icon: 'github', note: 'Repositories & open source' },
+      { name: 'VS Code', icon: 'vscode', note: 'Primary code editor' },
+      { name: 'Vite', icon: 'vite', note: 'Fast HMR & bundling' },
+      { name: 'Vercel', icon: 'vercel', note: 'Production deployments' },
+      { name: 'Netlify', icon: 'netlify', note: 'Static site hosting' },
+    ],
+  },
+];
